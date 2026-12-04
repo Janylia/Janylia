@@ -1,122 +1,123 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
    Contact and pre-order requests | North Star Bakery
   </title>
-  <link href="styles.css" rel="stylesheet"/>
- </head>
- <body>
-  <header>
-   <p class="brand">
+<link href="styles.css" rel="stylesheet"/>
+<script defer="True" src="script.js"></script></head>
+<body>
+<header>
+<p class="brand">
     North Star Bakery
    </p>
-   <nav aria-label="Main navigation">
-    <ul>
-     <li>
-      <a href="index.html">
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="index.html">
        Home
       </a>
-     </li>
-     <li>
-      <a href="products.html">
+</li>
+<li>
+<a href="products.html">
        Products
       </a>
-     </li>
-     <li>
-      <a href="about.html">
+</li>
+<li>
+<a href="about.html">
        About the Bakery
       </a>
-     </li>
-     <li>
-      <a aria-current="page" href="contact.html">
+</li>
+<li>
+<a aria-current="page" href="contact.html">
        Contact and Pre-orders
       </a>
-     </li>
-    </ul>
-   </nav>
-  </header>
-  <main>
-   <h1>
+</li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>
     Contact and pre-order requests
    </h1>
-   <section>
-    <h2>
+<section>
+<h2>
      Visit our bakery
     </h2>
-    <p>
+<p>
      Neighborhood shop. Contact us for the exact address.
     </p>
-    <p>
+<p>
      Sample hours: Monday–Saturday, 7 AM–5 PM.
     </p>
-   </section>
-   <section>
-    <h2>
+</section>
+<section>
+<h2>
      Request form
     </h2>
-    <p>
+<p>
      This demonstration form does not send orders.
     </p>
-    <form action="contact.html" method="get">
-     <div class="cards">
-      <fieldset>
-       <legend>
+<form action="contact.html" method="get" novalidate="">
+<div class="cards">
+<fieldset>
+<legend>
         Contact information
        </legend>
-       <label for="name">
+<label for="name">
         Name
        </label>
-       <input id="name" name="name" required=""/>
-       <label for="email">
+<input aria-describedby="name-error" id="name" name="name" required=""/><p aria-live="polite" class="field-error" id="name-error"></p>
+<label for="email">
         Email
        </label>
-       <input id="email" name="email" required="" type="email"/>
-      </fieldset>
-      <fieldset>
-       <legend>
+<input aria-describedby="email-error" id="email" name="email" required="" type="email"/><p aria-live="polite" class="field-error" id="email-error"></p>
+</fieldset>
+<fieldset>
+<legend>
         Request details
        </legend>
-       <label for="request">
+<label for="request">
         Request type
        </label>
-       <select id="request" name="request" required="">
-        <option value="">
+<select aria-describedby="request-error" id="request" name="request" required="">
+<option value="">
          Choose a request type
         </option>
-        <option value="preorder">
+<option value="preorder">
          Pre-order
         </option>
-        <option value="question">
+<option value="question">
          General question
         </option>
-       </select>
-       <label for="pickup">
+</select><p aria-live="polite" class="field-error" id="request-error"></p>
+<label for="pickup">
         Pickup date (if applicable)
        </label>
-       <input id="pickup" name="pickup" type="date"/>
-       <label for="details">
+<input id="pickup" name="pickup" type="date"/>
+<label for="details">
         Item details or question
        </label>
-       <textarea id="details" name="details" required=""></textarea>
-       <label for="allergies">
+<textarea aria-describedby="details-error" id="details" name="details" required=""></textarea><p aria-live="polite" class="field-error" id="details-error"></p>
+<label for="allergies">
         Allergy notes (optional)
        </label>
-       <textarea id="allergies" name="allergies"></textarea>
-      </fieldset>
-     </div>
-     <button type="submit">
+<textarea id="allergies" name="allergies"></textarea>
+</fieldset>
+</div>
+<button type="submit">
       Submit request
      </button>
-    </form>
-   </section>
-  </main>
-  <footer>
-   <p>
+<p id="form-status" role="status"></p></form>
+</section>
+</main>
+<footer>
+<p>
     North Star Bakery | Handmade for our community
    </p>
-  </footer>
- </body>
+</footer>
+</body>
 </html>

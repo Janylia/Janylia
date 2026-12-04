@@ -20,3 +20,10 @@ label { display:block; font-weight:bold; margin-top:.75rem; } input,select,texta
 :focus-visible { outline:3px solid var(--terracotta); outline-offset:3px; } header :focus-visible { outline-color:var(--white); }
 footer { text-align:center; } footer p { margin:0; }
 @media (min-width:768px) { header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.25rem 2rem; } nav ul { flex-direction:row; flex-wrap:wrap; margin:0; } main { padding:2rem; } h1 { font-size:2.7rem; } .cards,.hero { flex-direction:row; align-items:stretch; } .hero { align-items:center; } .hero > * { flex:1; } .hero img { width:45%; } }
+
+.field-error { color: #9e442b; font-weight: bold; margin: 0 0 .5rem; }
+.field-error:empty { display: none; }
+[aria-invalid="true"] { outline: 2px solid #9e442b; }
+[data-favorite] { margin-top: .75rem; }
+[data-favorite][aria-pressed="true"] { background: #533423; color: white; }
+#favorite-status, #form-status { font-weight: bold; }

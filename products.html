@@ -1,91 +1,92 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
    Our baked goods | North Star Bakery
   </title>
-  <link href="styles.css" rel="stylesheet"/>
- </head>
- <body>
-  <header>
-   <p class="brand">
+<link href="styles.css" rel="stylesheet"/>
+<script defer="True" src="script.js"></script></head>
+<body>
+<header>
+<p class="brand">
     North Star Bakery
    </p>
-   <nav aria-label="Main navigation">
-    <ul>
-     <li>
-      <a href="index.html">
+<nav aria-label="Main navigation">
+<ul>
+<li>
+<a href="index.html">
        Home
       </a>
-     </li>
-     <li>
-      <a aria-current="page" href="products.html">
+</li>
+<li>
+<a aria-current="page" href="products.html">
        Products
       </a>
-     </li>
-     <li>
-      <a href="about.html">
+</li>
+<li>
+<a href="about.html">
        About the Bakery
       </a>
-     </li>
-     <li>
-      <a href="contact.html">
+</li>
+<li>
+<a href="contact.html">
        Contact and Pre-orders
       </a>
-     </li>
-    </ul>
-   </nav>
-  </header>
-  <main>
-   <h1>
+</li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>
     Our baked goods
    </h1>
-   <div class="cards">
-    <section>
-     <h2>
+<div class="cards">
+<section>
+<h2>
       Breads
      </h2>
-     <img alt="Freshly baked bread" src="bakery-bread.jpg"/>
-     <p>
+<img alt="Freshly baked bread" src="bakery-bread.jpg"/>
+<p>
       Handmade breads for sandwiches and family meals: $5–$9.
      </p>
-     <figure>
-      <img alt="Our Signature Loaf" src="bakery-signature-loaf.jpg"/>
-      <figcaption>
+<figure>
+<img alt="Our Signature Loaf" src="bakery-signature-loaf.jpg"/>
+<figcaption>
        Signature Loaf: a neighborhood favorite.
       </figcaption>
-     </figure>
-    </section>
-    <section>
-     <h2>
+</figure>
+<button aria-pressed="false" data-favorite="bread" type="button">Save favorite</button></section>
+<section>
+<h2>
       Pastries
      </h2>
-     <p>
+<p>
       Sweet and savory pastries: $3–$6.
      </p>
-    </section>
-    <section>
-     <h2>
+<button aria-pressed="false" data-favorite="pastries" type="button">Save favorite</button></section>
+<section>
+<h2>
       Cakes
      </h2>
-     <p>
+<p>
       Celebration cakes: $25–$60, depending on size.
      </p>
-    </section>
-   </div>
-   <p>
+<button aria-pressed="false" data-favorite="cakes" type="button">Save favorite</button></section>
+</div><section><h2>My Favorites</h2><p aria-live="polite" id="favorite-status"></p><ul id="favorite-list"></ul><a href="contact.html">Plan a pre-order</a></section>
+<p>
     Prices are illustrative. No online checkout is available.
    </p>
-   <a class="button" href="contact.html">
+<a class="button" href="contact.html">
     Request a pre-order
    </a>
-  </main>
-  <footer>
-   <p>
+</main>
+<footer>
+<p>
     North Star Bakery | Handmade for our community
    </p>
-  </footer>
- </body>
+</footer>
+</body>
 </html>
